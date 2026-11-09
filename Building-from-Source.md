@@ -59,8 +59,8 @@ Both print `RESULT: PASS` when everything works. The second one needs internet.
 Every push builds Windows, Linux and Android on GitHub (`.github/workflows/build.yml`); the packages are under the run's **Artifacts**. Pushing a version tag publishes a release:
 
 ```bash
-git tag v0.2.0
-git push origin v0.2.0
+git tag v1.0.0
+git push origin v1.0.0
 ```
 
 For a stable Android signature add the repository secrets `ANDROID_KEYSTORE_BASE64`, `ANDROID_KEYSTORE_USER`, `ANDROID_KEYSTORE_PASSWORD` (details in [docs/TECHNICAL.md](https://github.com/ByReDoxXx/redox-gaming/blob/main/docs/TECHNICAL.md#continuous-integration)).

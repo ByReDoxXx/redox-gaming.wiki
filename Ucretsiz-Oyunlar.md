@@ -24,6 +24,17 @@ Liste, emülatörler için ücretsiz homebrew toplayan **[Retrobrews](https://re
 | Atari 2600 | 24 |
 | SNES | 14 |
 | Game Boy / Game Boy Color | 9 |
+| Vectrex | 40 |
+| TIC-80 | 12 |
+| DOOM | 2 (Freedoom, DOOM shareware) |
+| Cave Story | 1 |
+| Pokémon Mini | 1 |
+| CHIP-8 | 95 |
+| LowRes NX | 100 |
+| ColecoVision (Retrobrews; BIOS gerekli) | 101 |
+| Quake, Rick Dangerous, Dinothawr, Jump 'n Bump, Super Bros War, Arduboy, Uzebox, MicroW8, Intellivision | her biri 1–2 |
+
+TIC-80, Vectrex, Pokémon Mini, DOOM ve Cave Story oyunları [libretro içerik indiricisinden](https://buildbot.libretro.com/assets/cores/) (RetroArch'ın sunduğu ücretsiz dağıtılabilen oyunlar: TIC-80 kartuşları, hak sahibinin ücretsiz yaptığı Vectrex kütüphanesi, DOOM'un shareware bölümü, Cave Story) ve [Freedoom](https://freedoom.github.io)'dan (BSD lisansı) gelir.
 
 Liste günde bir kez yenilenir; çevrimdışıyken son liste kullanılır.
 

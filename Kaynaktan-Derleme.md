@@ -59,8 +59,8 @@ Her şey yolundaysa ikisi de `RESULT: PASS` yazar. İkincisi internet ister.
 Her gönderimde GitHub Windows, Linux ve Android'i derler (`.github/workflows/build.yml`); paketler çalıştırmanın **Artifacts** bölümündedir. Bir sürüm etiketi gönderince sürüm yayınlanır:
 
 ```bash
-git tag v0.2.0
-git push origin v0.2.0
+git tag v1.0.0
+git push origin v1.0.0
 ```
 
 Android imzasının sabit kalması için depo sırlarına `ANDROID_KEYSTORE_BASE64`, `ANDROID_KEYSTORE_USER`, `ANDROID_KEYSTORE_PASSWORD` ekleyin (ayrıntılar [docs/TEKNIK.md](https://github.com/ByReDoxXx/redox-gaming/blob/main/docs/TEKNIK.md#sürekli-entegrasyon-ci)).

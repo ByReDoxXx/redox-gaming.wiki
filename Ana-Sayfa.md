@@ -4,7 +4,7 @@
 
 # RedoX Gaming Wiki
 
-RedoX Gaming; **Windows, Linux, Android TV ve Android telefon** için ücretsiz ve açık kaynak bir retro oyun oynatıcıdır. libretro emülatör çekirdekleriyle 13 klasik sistemi oynatır, TV kumandası ve gamepad için tasarlanmış pixel art bir arayüzü vardır ve içinde ücretsiz, yasal homebrew oyunlardan oluşan bir mağaza bulunur.
+RedoX Gaming; **Windows, Linux, Android TV ve Android telefon** için ücretsiz ve açık kaynak bir retro oyun oynatıcıdır. libretro emülatör çekirdekleriyle 43 sistemi oynatır, TV kumandası ve gamepad için tasarlanmış pixel art bir arayüzü vardır ve içinde ücretsiz, yasal homebrew oyunlardan oluşan bir mağaza bulunur.
 
 ## Buradan başlayın
 
@@ -16,6 +16,7 @@ RedoX Gaming; **Windows, Linux, Android TV ve Android telefon** için ücretsiz 
 | 🆓 [Ücretsiz Oyunlar](Ucretsiz-Oyunlar) | homebrew mağazası ve oyunların kaynağı |
 | 🕹️ [Desteklenen Sistemler](Desteklenen-Sistemler) | sistemler, dosya türleri, çekirdekler, BIOS |
 | ❓ [SSS](SSS) | sık sorulan sorular ve çözümler |
+| ⚖️ [Yasal bilgiler](Yasal) | oyunlar, BIOS, oyun kaynakları, çevrim içi servisler, markalar |
 
 ## Geliştiriciler için
 

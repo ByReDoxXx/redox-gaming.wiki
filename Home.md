@@ -4,7 +4,7 @@
 
 # RedoX Gaming Wiki
 
-RedoX Gaming is a free, open-source retro game player for **Windows, Linux, Android TV and Android phones**. It plays 13 classic systems through libretro emulator cores, has a pixel-art interface made for the TV remote and the gamepad, and comes with a store of free, legal homebrew games.
+RedoX Gaming is a free, open-source retro game player for **Windows, Linux, Android TV and Android phones**. It plays 43 systems through libretro emulator cores, has a pixel-art interface made for the TV remote and the gamepad, and comes with a store of free, legal homebrew games.
 
 ## Start here
 
@@ -16,6 +16,7 @@ RedoX Gaming is a free, open-source retro game player for **Windows, Linux, Andr
 | 🆓 [Free Games](Free-Games) | the homebrew store and where the games come from |
 | 🕹️ [Supported Systems](Supported-Systems) | systems, file types, cores, BIOS |
 | ❓ [FAQ](FAQ) | common questions and fixes |
+| ⚖️ [Legal](Legal) | games, BIOS, game sources, online services, trademarks |
 
 ## For developers
 

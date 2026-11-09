@@ -23,6 +23,30 @@
 | Atari 7800 | `.a78` | ProSystem | GPLv2 | — |
 | Atari Lynx | `.lnx` | Handy | zlib | isteğe bağlı: `lynxboot.img` |
 | WonderSwan / Color | `.ws .wsc` | Beetle WonderSwan | GPLv2 | — |
+| SG-1000 | `.sg` | Genesis Plus GX | ticari olmayan | — |
+| Vectrex | `.vec` | VecX | GPLv3 | — (içinde) |
+| Pokémon Mini | `.min` | PokeMini | GPLv3 | isteğe bağlı (ücretsiz BIOS içinde) |
+| Game & Watch | `.mgw` | Game & Watch (gw) | zlib | — |
+| Watara Supervision | `.sv` | Potator | kamu malı | — |
+| TIC-80 | `.tic` | TIC-80 | MIT | — |
+| DOOM | `.wad` (Freedoom, `DOOM1.WAD`, kendi `DOOM.WAD`/`DOOM2.WAD`'ınız) | PrBoom | GPLv2 | `prboom.wad` (çekirdekle birlikte iner) |
+| Cave Story | `Doukutsu.exe`'nin bulunduğu klasör | NXEngine | GPLv3 | — |
+| Quake | `id1/pak0.pak` | TyrQuake | GPLv2 | — |
+| Rick Dangerous | Rick klasöründe `.zip` | xrick | GPL | — |
+| Dinothawr | Dinothawr klasöründe `.game` | Dinothawr | GPLv3 | — |
+| Jump 'n Bump | Jump 'n Bump klasöründe `.dat` | Jump 'n Bump | GPLv2 | — |
+| Super Bros War | Super Bros War klasöründe `.game` | Super Bros War | GPLv2 | — |
+| Arduboy | Arduboy klasöründe `.hex` | Arduous | GPLv3 | — |
+| CHIP-8 | `.ch8 .sc8 .xo8` | JAXE | MIT | — |
+| Uzebox | `.uze` | Uzem | GPLv3 | — |
+| LowRes NX | `.nx` | LowRes NX | zlib | — |
+| MicroW8 | `.uw8` | MicroW8 | Unlicense | — |
+| Sega CD / Mega CD | Sega CD klasöründe `.cue .chd .iso` | Genesis Plus GX | ticari olmayan | **gerekli**: `bios_CD_U.bin`, `bios_CD_E.bin` ya da `bios_CD_J.bin` |
+| PC Engine CD | PC Engine CD klasöründe `.cue .chd .ccd` | Beetle PCE Fast | GPLv2 | **gerekli**: `syscard3.pce` |
+| ColecoVision | `.col .cv` (Coleco klasöründe `.rom .bin`) | Gearcoleco | GPLv3 | **gerekli**: `colecovision.rom` |
+| Intellivision | `.int` (Intellivision klasöründe `.bin .rom`) | FreeIntv | GPLv3 | **gerekli**: `exec.bin` ve `grom.bin` |
+| Atari 5200 | `.a52` (5200 klasöründe `.bin`) | a5200 | GPLv2 | isteğe bağlı: `5200.rom` |
+| Odyssey² / Videopac | Odyssey2 klasöründe `.bin` | O2EM | Artistic | **gerekli**: `o2rom.bin` (ya da `c52.bin`, `g7400.bin`, `jopac.bin`) |
 
 ## Çekirdekler hakkında
 
@@ -30,11 +54,11 @@
 
 ## BIOS dosyaları
 
-BIOS dosyaları kendi konsolunuzdan gelir. Onları [veri klasöründeki](Kurulum#verileriniz-nerede) `system/` klasörüne koyun. RedoX Gaming asla BIOS indirmez.
+BIOS dosyaları kendi konsolunuzdan gelir. Onları [veri klasöründeki](Kurulum#verileriniz-nerede) `system/` klasörüne koyun. RedoX Gaming asla BIOS indirmez. Bilinen bir BIOS dosyası içeren bir klasör eklediğinizde (ör. USB bellekte) dosya otomatik olarak `system/`'e kopyalanır. BIOS'u eksik bir oyunu açınca eklenmesi gereken dosyanın adı gösterilir.
 
 ## (Henüz) desteklenmeyenler
 
-Çekirdekleri donanımsal 3B çizim isteyen sistemler (Nintendo 64, PSP, Dreamcast…) libretro host'ta ek çalışma gerektirir ve henüz desteklenmiyor.
+Çekirdekleri donanımsal 3B çizim isteyen sistemler (Nintendo 64, PSP, Dreamcast, Vircon32…) libretro host'ta ek çalışma gerektirir ve henüz desteklenmiyor.
 
 ## Nintendo DS
 

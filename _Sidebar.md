@@ -12,6 +12,7 @@
 - [Building from Source](Building-from-Source)
 - [Architecture](Architecture)
 - [Contributing](Contributing)
+- [Legal](Legal)
 
 **Türkçe**
 - [Ana Sayfa](Ana-Sayfa)
@@ -25,3 +26,4 @@
 - [Kaynaktan Derleme](Kaynaktan-Derleme)
 - [Mimari](Mimari)
 - [Katkı](Katki)
+- [Yasal bilgiler](Yasal)
